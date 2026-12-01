@@ -26,7 +26,9 @@ def parse_args():
                         help = "Model name following Ollama naming standards (see www.ollama.com/models)")
     parser.add_argument("-o", "--output", type = Path, default = None,
                         help = "Define an output path. Defaults to svo_<modelname>.json.")
-    parser.add_argument("-l", "--local", action = "store_true",
+    parser.add_argument("-l", "--logout", type = Path, default = None,
+                        help = "Define a path for the log file. Defaults to svo_<modelname>_raw.txt")
+    parser.add_argument("--local", action = "store_true",
                         help = "Script defaults to HPC behaviour. Use -l for local inference.")
 
     # Additional model options that are usually not changed
@@ -34,7 +36,7 @@ def parse_args():
                             help = "Turns on thinking. Disabled by default for SVO parsing.")
     parser.add_argument("--seed", type = int, default = 42)
     parser.add_argument("--temperature", type = float, default = 0)
-    parser.add_argument("--max-sent", type = int, default = None,
+    parser.add_argument("--max_sent", type = int, default = None,
                         help = "Process only the first N sentences for testing")
 
     return parser.parse_args()
@@ -85,9 +87,10 @@ If there are multiple verbs or an object is separated into multiple observations
 def load_data(fp, column, local = False):
     if local == False:
         HOME = Path("/pfs/data6/home/hd/hd_hd/hd_gn354")
+        fp = Path(HOME / fp)
 
     df = read_tabular(fp)
-    input = df['column']
+    input = df[column]
 
     return input
 
@@ -132,7 +135,7 @@ def inference(input, modelname, opts, thinking, logfile):
         response = client.chat(
             model = modelname,
             messages = messages,
-            opts = opts,
+            options = opts,
             format = svo_schema,
             think = thinking
         )
@@ -165,3 +168,45 @@ def validation(outputfile, pyd_schema):
             continue
 
     return json_out
+
+def main():
+    args = parse_args()
+
+    HOME = Path("/pfs/data6/home/hd/hd_hd/hd_gn354")
+
+    # Set file names
+    model_tag = args.model.replace(":", "_")
+
+    if args.local:
+        out_path = args.output or Path(f"svo_{model_tag}.json")
+        log_path = args.logout or Path(f"svo_{model_tag}_raw.txt")
+    else:
+        out_path = Path(HOME / args.output) or Path(f"svo_{model_tag}.json")
+        out_path = Path(HOME / args.logout) or Path(f"svo_{model_tag}_raw.txt")
+
+    # Load data
+    input = load_data(args.input, args.column, args.local)
+
+    if args.max_sent:
+        input = input[args.max_sent]
+
+    print(len(input))
+
+    # Set options
+    opts = {
+        "seed": args.seed,
+        "temperature": args.temperature
+    }
+
+    print(f"Options: {opts}")
+
+    # Run inference
+    out = inference(input, args.model, opts, args.thinking, log_path)
+
+    validated = validation(out, SentenceSVO)
+
+    with open(out_path, "w", encoding = "utf-8") as f:
+        json.dump(validated, f, indent=2, ensure_ascii = False)
+
+if __name__ == "__main__":
+    main()
