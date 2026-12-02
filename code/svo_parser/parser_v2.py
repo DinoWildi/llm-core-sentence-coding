@@ -188,9 +188,10 @@ def main():
     input = load_data(args.input, args.column, args.local)
 
     if args.max_sent:
-        input = input[args.max_sent]
+        input = input[0:args.max_sent]
 
     print(len(input))
+    print(f"First input lines for checking: {input[0:2]}")
 
     # Set options
     opts = {

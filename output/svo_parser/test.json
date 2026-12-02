@@ -1,0 +1,174 @@
+[
+  {
+    "svos": [
+      {
+        "sentence": "Wohnungen seien kein Spekulationsobjekt, sie sind unsere Heimat , sagte Habeck 2018.",
+        "subject": "Wohnungen",
+        "verb": "sein",
+        "object": "kein Spekulationsobjekt"
+      },
+      {
+        "sentence": "Wohnungen seien kein Spekulationsobjekt, sie sind unsere Heimat , sagte Habeck 2018.",
+        "subject": "sie",
+        "verb": "sein",
+        "object": "unsere Heimat"
+      },
+      {
+        "sentence": "Wohnungen seien kein Spekulationsobjekt, sie sind unsere Heimat , sagte Habeck 2018.",
+        "subject": "Habeck",
+        "verb": "sagen",
+        "object": "Wohnungen seien kein Spekulationsobjekt, sie sind unsere Heimat"
+      }
+    ]
+  },
+  {
+    "svos": [
+      {
+        "sentence": "Ein Netzwerk aus Umweltverbänden, Thinktanks, Lobbyorganisationen und Politik verteilt passende Studien, Aufträge und Jobs ihre Kader dominieren mittlerweile Energieverbände, Ministerien und selbst Gerichte.",
+        "subject": "Ein Netzwerk aus Umweltverbänden, Thinktanks, Lobbyorganisationen und Politik",
+        "verb": "verteilen",
+        "object": "passende Studien"
+      },
+      {
+        "sentence": "Ein Netzwerk aus Umweltverbänden, Thinktanks, Lobbyorganisationen und Politik verteilt passende Studien, Aufträge und Jobs ihre Kader dominieren mittlerweile Energieverbände, Ministerien und selbst Gerichte.",
+        "subject": "Ein Netzwerk aus Umweltverbänden, Thinktanks, Lobbyorganisationen und Politik",
+        "verb": "verteilen",
+        "object": "Aufträge"
+      },
+      {
+        "sentence": "Ein Netzwerk aus Umweltverbänden, Thinktanks, Lobbyorganisationen und Politik verteilt passende Studien, Aufträge und Jobs ihre Kader dominieren mittlerweile Energieverbände, Ministerien und selbst Gerichte.",
+        "subject": "Ein Netzwerk aus Umweltverbänden, Thinktanks, Lobbyorganisationen und Politik",
+        "verb": "verteilen",
+        "object": "Jobs"
+      },
+      {
+        "sentence": "Ein Netzwerk aus Umweltverbänden, Thinktanks, Lobbyorganisationen und Politik verteilt passende Studien, Aufträge und Jobs ihre Kader dominieren mittlerweile Energieverbände, Ministerien und selbst Gerichte.",
+        "subject": "ihre Kader",
+        "verb": "dominieren",
+        "object": "Energieverbände"
+      },
+      {
+        "sentence": "Ein Netzwerk aus Umweltverbänden, Thinktanks, Lobbyorganisationen und Politik verteilt passende Studien, Aufträge und Jobs ihre Kader dominieren mittlerweile Energieverbände, Ministerien und selbst Gerichte.",
+        "subject": "ihre Kader",
+        "verb": "dominieren",
+        "object": "Ministerien"
+      },
+      {
+        "sentence": "Ein Netzwerk aus Umweltverbänden, Thinktanks, Lobbyorganisationen und Politik verteilt passende Studien, Aufträge und Jobs ihre Kader dominieren mittlerweile Energieverbände, Ministerien und selbst Gerichte.",
+        "subject": "ihre Kader",
+        "verb": "dominieren",
+        "object": "selbst Gerichte"
+      }
+    ]
+  },
+  {
+    "svos": [
+      {
+        "sentence": "Eher eine Fußnote, aber eine bemerkenswerte: Der Mann, der als Minister den Umbau des Heizungsmarktes politisch vorantrieb, landet im Umfeld eines Investors, zu dessen strategischen Partnern und Minderheitsgesellschaftern die Viessmann Generations Group gehört.",
+        "subject": "Der Mann",
+        "verb": "vorantreiben",
+        "object": "den Umbau des Heizungsmarktes"
+      },
+      {
+        "sentence": "Eher eine Fußnote, aber eine bemerkenswerte: Der Mann, der als Minister den Umbau des Heizungsmarktes politisch vorantrieb, landet im Umfeld eines Investors, zu dessen strategischen Partnern und Minderheitsgesellschaftern die Viessmann Generations Group gehört.",
+        "subject": "Der Mann",
+        "verb": "landen",
+        "object": null
+      },
+      {
+        "sentence": "Eher eine Fußnote, aber eine bemerkenswerte: Der Mann, der als Minister den Umbau des Heizungsmarktes politisch vorantrieb, landet im Umfeld eines Investors, zu dessen strategischen Partnern und Minderheitsgesellschaftern die Viessmann Generations Group gehört.",
+        "subject": "die Viessmann Generations Group",
+        "verb": "gehören",
+        "object": null
+      }
+    ]
+  },
+  {
+    "svos": [
+      {
+        "sentence": "Diese Novellen aus dem Hause von Bundeswirtschaftsministerin Katherina Reiche (CDU) stoßen auf breite Kritik.",
+        "subject": "Diese Novellen aus dem Hause von Bundeswirtschaftsministerin Katherina Reiche (CDU)",
+        "verb": "stoßen",
+        "object": "breite Kritik"
+      }
+    ]
+  },
+  {
+    "svos": [
+      {
+        "sentence": "Sie genießt in der Erneuerbaren-Branche und weit darüber hinaus hohes Ansehen.",
+        "subject": "Sie",
+        "verb": "genießen",
+        "object": "hohes Ansehen"
+      }
+    ]
+  },
+  {
+    "svos": [
+      {
+        "sentence": "Merz müsse seinen Worten in Hürtgenwald nun allerdings auch Taten folgen lassen.",
+        "subject": "Merz",
+        "verb": "folgen lassen",
+        "object": "Taten"
+      }
+    ]
+  },
+  {
+    "svos": [
+      {
+        "sentence": "Vielleicht ist sie mit den Haken und Ösen des Energiesystems aber auch zu verbunden.",
+        "subject": "sie",
+        "verb": "sein",
+        "object": null
+      },
+      {
+        "sentence": "Vielleicht ist sie mit den Haken und Ösen des Energiesystems aber auch zu verbunden.",
+        "subject": "sie",
+        "verb": "verbinden",
+        "object": null
+      }
+    ]
+  },
+  {
+    "svos": [
+      {
+        "sentence": "Es braucht jetzt einen Klima-Notfallplan der Bundesregierung , sagte die Fraktionsvorsitzende Katharina Dröge in Berlin.",
+        "subject": "Es",
+        "verb": "brauchen",
+        "object": "einen Klima-Notfallplan der Bundesregierung"
+      },
+      {
+        "sentence": "Es braucht jetzt einen Klima-Notfallplan der Bundesregierung , sagte die Fraktionsvorsitzende Katharina Dröge in Berlin.",
+        "subject": "die Fraktionsvorsitzende Katharina Dröge",
+        "verb": "sagen",
+        "object": "Es braucht jetzt einen Klima-Notfallplan der Bundesregierung"
+      }
+    ]
+  },
+  {
+    "svos": [
+      {
+        "sentence": "Unzufrieden zeigt sich auch der Deutsche Mieterbund.",
+        "subject": "der Deutsche Mieterbund",
+        "verb": "zeigen",
+        "object": null
+      }
+    ]
+  },
+  {
+    "svos": [
+      {
+        "sentence": "Trotz ihrer Hoffnungen in Scheer fürchten viele, dass sie bei den Verhandlungen über die Energiegesetze nicht allzu viel wird ausrichten können.",
+        "subject": "viele",
+        "verb": "fürchten",
+        "object": null
+      },
+      {
+        "sentence": "Trotz ihrer Hoffnungen in Scheer fürchten viele, dass sie bei den Verhandlungen über die Energiegesetze nicht allzu viel wird ausrichten können.",
+        "subject": "sie",
+        "verb": "ausrichten",
+        "object": "nicht allzu viel"
+      }
+    ]
+  }
+]
